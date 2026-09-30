@@ -1,13 +1,37 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Flavors of Reward Positivity: Testing the Psychometric Properties of Tasks used to Elicit the Reward Positivity in Healthy Individuals",
+  "description": "This dataset contains EEG recordings collected from healthy individuals performing multiple tasks designed to elicit the reward positivity, an event-related potential associated with reward feedback processing. It was assembled to test the psychometric properties, such as reliability, of these different task variants. The data are organized in BIDS format using MNE-BIDS.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
     "[Unspecified1]": {},
     "[Unspecified2]": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "reward positivity"
+    },
+    {
+      "term": "psychometric properties"
+    },
+    {
+      "term": "reward processing"
+    },
+    {
+      "term": "event-related potentials"
+    },
+    {
+      "term": "reliability"
+    },
+    {
+      "term": "feedback processing"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds008730.v1.0.0",
@@ -36,10 +60,10 @@
     }
   ],
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "36 B (1 files)"
   ],
@@ -52,27 +76,6 @@
     ".vhdr",
     ".vmrk",
     ".yml"
-  ],
-  "description": "This dataset examines the psychometric properties of experimental tasks designed to elicit the reward positivity (RewP), an event-related potential associated with feedback processing, in healthy individuals. EEG data were collected while participants completed multiple task variants to assess the reliability and validity of RewP measures across paradigms.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "reward positivity"
-    },
-    {
-      "term": "Event-Related Potentials, P300",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D018913"
-    },
-    {
-      "term": "feedback processing"
-    },
-    {
-      "term": "psychometrics"
-    }
   ],
   "source_hash": "ffffa712c449c9088726d530fd0769a099ff228ab8f8008051329cf081f51855"
 }
