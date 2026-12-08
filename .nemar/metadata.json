@@ -1,97 +1,28 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "dataset_id": "on008730",
+  "source": "openneuro",
+  "source_id": "ds008730",
   "title": "Flavors of Reward Positivity: Testing the Psychometric Properties of Tasks used to Elicit the Reward Positivity in Healthy Individuals",
-  "license": "CC0",
-  "dataset_type": "raw",
   "authors": {
     "[Unspecified1]": {},
     "[Unspecified2]": {}
   },
+  "license": "CC0",
+  "dataset_type": "raw",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds008730.v1.0.0",
       "identifier_type": "DOI",
       "relation_type": "IsIdenticalTo"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/on008730",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/on008730",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.21105/joss.01896",
-      "identifier_type": "DOI",
-      "relation_type": "References"
-    },
-    {
-      "identifier": "10.1038/s41597-019-0104-8",
-      "identifier_type": "DOI",
-      "relation_type": "References"
     }
   ],
-  "resource_type_general": "Dataset",
-  "modalities": [
+  "pipeline_stage": "seeded",
+  "bids_version": "1.9.0",
+  "recording_modality": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
-  "sizes": [
-    "43.73 GB (936 files)"
-  ],
-  "formats": [
-    ".DS_Store",
-    ".eeg",
-    ".json",
-    ".md",
-    ".tsv",
-    ".vhdr",
-    ".vmrk",
-    ".yml"
-  ],
-  "description": "This dataset contains EEG recordings collected to examine the psychometric properties (such as reliability) of several tasks used to elicit the reward positivity, an event-related potential associated with reward processing, in healthy individuals. The data are organized in BIDS format using MNE-BIDS (EEG recorded in BrainVision format: .eeg/.vhdr/.vmrk), and are released under a CC0 license.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "reward positivity"
-    },
-    {
-      "term": "event-related potentials"
-    },
-    {
-      "term": "reward processing"
-    },
-    {
-      "term": "Psychometrics",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D011594"
-    },
-    {
-      "term": "Reproducibility of Results",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D015203"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "Evoked Potentials",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005071"
-    },
-    {
-      "term": "Reward",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012201"
-    }
-  ],
-  "source_hash": "ffffa712c449c9088726d530fd0769a099ff228ab8f8008051329cf081f51855"
+  "datatypes": [
+    "eeg"
+  ]
 }
