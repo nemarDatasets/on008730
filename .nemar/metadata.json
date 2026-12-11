@@ -2,18 +2,31 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Flavors of Reward Positivity: Testing the Psychometric Properties of Tasks used to Elicit the Reward Positivity in Healthy Individuals",
+  "description": "This dataset contains EEG recordings collected to examine the psychometric properties of several tasks used to elicit the reward positivity, an event-related potential component linked to reward processing, in healthy individuals. It supports comparison of task variants, or 'flavors', in terms of measurement reliability and validity. The data are organized in BIDS format.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
     "[Unspecified1]": {},
     "[Unspecified2]": {}
   },
-  "related_identifiers": [
+  "keywords": [
     {
-      "identifier": "10.18112/openneuro.ds008730.v1.0.0",
-      "identifier_type": "DOI",
-      "relation_type": "IsIdenticalTo"
+      "term": "EEG"
     },
+    {
+      "term": "reward positivity"
+    },
+    {
+      "term": "reward processing"
+    },
+    {
+      "term": "psychometrics"
+    },
+    {
+      "term": "event-related potentials"
+    }
+  ],
+  "related_identifiers": [
     {
       "identifier": "https://github.com/nemarDatasets/on008730",
       "identifier_type": "URL",
@@ -33,13 +46,18 @@
       "identifier": "10.1038/s41597-019-0104-8",
       "identifier_type": "DOI",
       "relation_type": "References"
+    },
+    {
+      "identifier": "10.18112/openneuro.ds008730.v1.0.0",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "43.73 GB (936 files)"
   ],
@@ -53,23 +71,5 @@
     ".vmrk",
     ".yml"
   ],
-  "description": "This dataset contains EEG recordings collected to evaluate the psychometric properties of several tasks used to elicit the reward positivity (RewP) in healthy individuals. It supports comparison of task variants, or 'flavors', of the reward positivity paradigm. The data are organized in BIDS format using MNE-BIDS.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "reward positivity"
-    },
-    {
-      "term": "psychometrics"
-    },
-    {
-      "term": "reward processing"
-    },
-    {
-      "term": "event-related potentials"
-    }
-  ],
-  "source_hash": "ffffa712c449c9088726d530fd0769a099ff228ab8f8008051329cf081f51855"
+  "source_hash": "b53b3806ff97682e25d0ee210cb98a65c7e2ad57a4cad062d86831062a8e04bf"
 }
